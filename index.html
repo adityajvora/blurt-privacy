@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>blurt — Privacy Policy</title>
+<style>
+  :root{--ink:#16161a;--muted:#5c5c66;--line:#e4e4e8;--bg:#fbfbfa;--panel:#fff;--accent:#16161a}
+  @media (prefers-color-scheme:dark){:root{--ink:#efefea;--muted:#a0a0aa;--line:#2a2a30;--bg:#111114;--panel:#18181c;--accent:#efefea}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-text-size-adjust:100%}
+  .wrap{max-width:760px;margin:0 auto;padding:48px 22px 96px}
+  h1{font-size:2rem;line-height:1.2;margin:0 0 6px;letter-spacing:-.02em}
+  .sub{color:var(--muted);margin:0 0 36px;font-size:.95rem}
+  h2{font-size:1.15rem;margin:44px 0 12px;letter-spacing:-.01em}
+  h3{font-size:1rem;margin:26px 0 8px}
+  p,li{color:var(--ink)}
+  .muted{color:var(--muted)}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:18px 0}
+  .lede{font-size:1.05rem}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:.94rem;display:block;overflow-x:auto}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-weight:600;color:var(--muted);font-size:.82rem;text-transform:uppercase;letter-spacing:.04em}
+  code{background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:1px 5px;font-size:.9em}
+  a{color:var(--accent)}
+  footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
+  ul{padding-left:22px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>blurt — Privacy Policy</h1>
+<p class="sub">Last updated 23 August 2026 · Version 1.0</p>
+
+<div class="card">
+<p class="lede"><strong>The short version.</strong> blurt records voice notes, turns them into text, and summarises them
+<strong>entirely on your phone</strong>. Your recordings, transcripts, summaries and tasks are never uploaded to us. We do not
+operate a server that holds your content, we have no account system, and we run no analytics, advertising or tracking of any
+kind. There is nothing for us to look at, sell, or lose.</p>
+</div>
+
+<h2>1. Who is responsible for your data</h2>
+<p>blurt is built and operated by <strong>Aditya Vora</strong>, an individual developer based in India, acting as the
+<em>data controller</em> (the person who decides how and why personal data is handled).</p>
+<p>Privacy questions, requests and complaints: <strong><a href="mailto:sentinelthoughtworks@gmail.com">sentinelthoughtworks@gmail.com</a></strong></p>
+<p class="muted">For the purposes of India's Digital Personal Data Protection Act, 2023 and the Digital Personal Data
+Protection Rules, 2025, the same contact acts as the <strong>Grievance Officer</strong>. We aim to acknowledge every request
+within 7 days and resolve it within 30 days.</p>
+
+<h2>2. What data exists, and where it lives</h2>
+<p>Everything below is stored in blurt's private storage on your own device, which other apps cannot read. None of it is
+transmitted to us.</p>
+<table>
+<tr><th>Data</th><th>Why it exists</th><th>Where it is</th></tr>
+<tr><td>Audio recordings</td><td>The note you recorded</td><td>Your device only</td></tr>
+<tr><td>Transcripts, summaries, tasks, reminders</td><td>The output of on-device speech recognition and summarisation</td><td>Your device only</td></tr>
+<tr><td>Folders, tags, corrections, settings</td><td>How you organise and configure the app</td><td>Your device only</td></tr>
+<tr><td>Your first name (optional)</td><td>To address you in the app</td><td>Your device only</td></tr>
+<tr><td>Your email (optional)</td><td>Only if you asked for product updates</td><td>Your device only — see §4</td></tr>
+</table>
+<p><strong>Uninstalling blurt deletes all of it.</strong> There is no copy anywhere else.</p>
+
+<h2>3. What we never do</h2>
+<ul>
+<li>We never upload your audio, transcripts, summaries or tasks.</li>
+<li>We never use your voice or your words to train any model, ours or anyone else's.</li>
+<li>We run <strong>no analytics, no telemetry, no crash reporting, no advertising identifiers</strong> and no third-party
+tracking SDKs. The app contains none.</li>
+<li>We never sell or share personal information, and we never have. Under the California Consumer Privacy Act this means we
+do not "sell" or "share" personal information as those terms are defined, and we do not engage in targeted advertising.</li>
+<li>We do not ask you to create an account, because there is nothing to hold one for.</li>
+<li>We carry out no automated decision-making or profiling that produces legal or similarly significant effects.</li>
+</ul>
+
+<h2>4. The only times blurt uses the internet</h2>
+<p>blurt makes network requests in exactly three situations. Speech recognition and summarisation are <em>not</em> among
+them — those run on your device's own processor and work in aeroplane mode.</p>
+<table>
+<tr><th>When</th><th>Who receives it</th><th>What they receive</th></tr>
+<tr><td>Downloading an AI model (once per model)</td><td>Hugging Face, Inc. (<code>huggingface.co</code>)</td><td>A normal web request: your IP address and the file requested. No note content.</td></tr>
+<tr><td>You tap Send to Notion on a specific note</td><td>Notion Labs, Inc. (<code>api.notion.com</code>)</td><td>That note's content, and your Notion credentials, which you supplied</td></tr>
+<tr><td>You tap Send to Slack on a specific note</td><td>Slack Technologies (<code>hooks.slack.com</code>)</td><td>That note's content, sent to the webhook you configured</td></tr>
+</table>
+<p>Exporting to Obsidian writes a file to a folder you choose on your own device and involves no network request at all.</p>
+<p><strong>The optional product-update email is not currently transmitted anywhere.</strong> If you enter it, it is stored on
+your device only. Should we ever begin sending update emails, we will ask for your consent again first, and this policy will
+be updated before that happens.</p>
+<p>You can review a running count of every network request blurt has made, on your own device, under
+<strong>Settings → Privacy</strong>.</p>
+
+<h2>5. Legal bases for processing (UK/EU GDPR)</h2>
+<p>Where the UK or EU General Data Protection Regulation applies, our legal bases are:</p>
+<table>
+<tr><th>Activity</th><th>Legal basis</th></tr>
+<tr><td>Recording, transcribing and summarising on your device</td><td><strong>Article 6(1)(b)</strong> — performance of the contract: this is the service you installed the app to receive.</td></tr>
+<tr><td>Downloading AI models</td><td><strong>Article 6(1)(b)</strong> — the app cannot function without them.</td></tr>
+<tr><td>Sending a note to Notion, Slack or a file</td><td><strong>Article 6(1)(a)</strong> — consent, given by the specific action of tapping Send. You may withdraw it at any time by disconnecting the destination.</td></tr>
+<tr><td>Storing an optional email for product updates</td><td><strong>Article 6(1)(a)</strong> — consent, which you may withdraw by clearing the field.</td></tr>
+</table>
+<p>Voice recordings can contain <em>special category</em> data under Article 9 if you happen to discuss health, beliefs or
+similar topics. Because that content never reaches us and is processed only on your own device under your own control, we
+do not process it as a controller in any meaningful sense. If you choose to export such a note to a third-party service, you
+are doing so on the basis of your explicit consent under Article 9(2)(a).</p>
+
+<h2>6. Your rights</h2>
+<p>You have the rights below. Because your data lives only on your device, <strong>most of them you can exercise directly,
+immediately, without asking anyone</strong> — which is stronger than a request process, not weaker.</p>
+<table>
+<tr><th>Right</th><th>How to exercise it</th></tr>
+<tr><td>Access / know what is held</td><td>Open the app. Everything held is visible in it.</td></tr>
+<tr><td>Portability — get a copy</td><td><strong>Settings → Export your notes</strong> produces a machine-readable file of your notes.</td></tr>
+<tr><td>Rectification — correct it</td><td>Edit any note, title, task or transcript correction in the app.</td></tr>
+<tr><td>Erasure / deletion</td><td>Delete a note in the app, or uninstall blurt to remove everything.</td></tr>
+<tr><td>Restrict or object to processing</td><td>Stop recording, or disconnect any export destination.</td></tr>
+<tr><td>Withdraw consent</td><td>Disconnect Notion or Slack; clear the optional email field.</td></tr>
+<tr><td>Non-discrimination (California)</td><td>We offer no different price or service level based on privacy choices.</td></tr>
+<tr><td>Nominate another person to act for you (India, DPDP)</td><td>Contact us at the address in §1.</td></tr>
+</table>
+<p>If you believe we have handled your data improperly, you may complain to a supervisory authority: in the EU, your national
+data protection authority; in the UK, the <a href="https://ico.org.uk/">Information Commissioner's Office</a>; in India, the
+Data Protection Board of India. We would appreciate the chance to resolve it first.</p>
+
+<h2>7. International transfers</h2>
+<p>Your notes are not transferred anywhere. The limited requests in §4 reach providers that may process data outside your
+country — Hugging Face, Notion and Slack are United States companies. Those transfers occur only when you download a model
+or explicitly send a note, and are governed by each provider's own safeguards, including Standard Contractual Clauses and the
+EU-US Data Privacy Framework where applicable. Their privacy policies govern what they do with what they receive.</p>
+
+<h2>8. How long data is kept</h2>
+<p>For as long as you keep it, and no longer. We hold nothing, so we impose no retention period of our own. Two details worth
+knowing:</p>
+<ul>
+<li>A deleted note is retained on your device for <strong>7 days</strong> so an accidental deletion can be undone, then removed.</li>
+<li>You can have blurt automatically delete audio after transcription, under <strong>Settings → Storage</strong>.</li>
+</ul>
+
+<h2>9. Security</h2>
+<p>blurt stores its data in app-private storage, which Android prevents other apps from reading. Credentials for optional
+destinations such as Notion or Slack are held using Android's encrypted storage, protected by your device's hardware-backed
+keystore. The app permits no unencrypted network connections. The strongest protection, however, is architectural: content
+that is never transmitted cannot be intercepted, and a breach of our systems cannot expose notes we do not hold.</p>
+<p>You should also protect the device itself with a screen lock, since anyone with access to an unlocked phone can open the app.</p>
+
+<h2>10. Personal data breaches</h2>
+<p>Because we hold no user content, a breach of any system we operate could not expose your notes. Should a breach
+nevertheless occur that affects personal data for which we are responsible, we will notify the relevant supervisory
+authority and affected individuals as required — within 72 hours under the UK/EU GDPR, and as prescribed by the Digital
+Personal Data Protection Rules, 2025 in India.</p>
+
+<h2>11. Children</h2>
+<p>blurt is not directed at, or intended for, children. We do not knowingly process the personal data of anyone under 18.
+India's Digital Personal Data Protection Act treats anyone under 18 as a child and requires verifiable parental consent; we
+do not seek to process children's data at all. If you believe a child has used the app, deleting the app removes all
+associated data from the device.</p>
+
+<h2>12. Changes to this policy</h2>
+<p>If this policy changes materially — particularly if blurt ever begins transmitting data it does not transmit today — we
+will update this page, revise the date at the top, and surface the change in the app before the new behaviour takes effect.
+Past versions remain visible in this page's public revision history.</p>
+
+<h2>13. Contact</h2>
+<p>Aditya Vora — individual developer, India<br>
+<a href="mailto:sentinelthoughtworks@gmail.com">sentinelthoughtworks@gmail.com</a></p>
+
+<footer>
+blurt is a private voice-notes app. Recording, transcription and summarisation all run on your device.
+</footer>
+
+</div>
+</body>
+</html>

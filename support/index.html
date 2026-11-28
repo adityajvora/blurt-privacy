@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>blurt — Support</title>
+<meta name="description" content="Help and contact details for blurt, a private voice-notes app for Android.">
+<style>
+  :root{--ink:#16161a;--muted:#5c5c66;--line:#e4e4e8;--bg:#fbfbfa;--panel:#fff;--accent:#16161a}
+  @media (prefers-color-scheme:dark){:root{--ink:#efefea;--muted:#a0a0aa;--line:#2a2a30;--bg:#111114;--panel:#18181c;--accent:#efefea}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-text-size-adjust:100%}
+  .wrap{max-width:760px;margin:0 auto;padding:48px 22px 96px}
+  h1{font-size:2rem;line-height:1.2;margin:0 0 6px;letter-spacing:-.02em}
+  .sub{color:var(--muted);margin:0 0 36px;font-size:.95rem}
+  h2{font-size:1.15rem;margin:44px 0 12px;letter-spacing:-.01em}
+  h3{font-size:1rem;margin:28px 0 6px}
+  p,li{color:var(--ink)}
+  .muted{color:var(--muted)}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:18px 0}
+  .lede{font-size:1.05rem}
+  a{color:var(--accent)}
+  footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
+  ul{padding-left:22px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>blurt — Support</h1>
+<p class="sub">Help, answers and how to reach us</p>
+
+<div class="card">
+<p class="lede"><strong>What blurt is.</strong> blurt is a voice-notes app for Android. You talk; it turns what you said
+into a transcript, a summary and a list of tasks. All of that happens <strong>on your phone</strong>, using AI models that
+run on the phone itself. There is no account to create and no server holding your notes.</p>
+</div>
+
+<h2>Contact support</h2>
+<p>Email <strong><a href="mailto:sentinelthoughtworks@gmail.com?subject=blurt%20support">sentinelthoughtworks@gmail.com</a></strong></p>
+<p class="muted">If something isn't working, it helps to include your phone model, your Android version, and what you
+were doing when it happened. Please don't send recordings or note content unless you want to — we never need them to
+help, and we have no way to see them otherwise.</p>
+
+<h2>Privacy</h2>
+<p>Read the <a href="../">blurt privacy policy</a>. In short: your recordings, transcripts and summaries are not uploaded
+to us. You can see a count of every network request blurt has made under <strong>Settings → Privacy</strong>.</p>
+
+<h2>Common questions</h2>
+
+<h3>Why does processing a note take a while?</h3>
+<p>Because the work happens on your phone, not on a powerful computer somewhere else. Turning speech into text and then
+writing a summary are both heavy jobs, and your phone's processor does them itself. That is the price of keeping your
+words private. Longer recordings take longer, and older phones are slower.</p>
+<p>You don't need to wait on the screen. Processing carries on in the background and shows a notification while it runs. If
+it is interrupted, it picks up again the next time you open blurt.</p>
+
+<h3>What is the model download?</h3>
+<p>The first time you set blurt up, it downloads the AI models it needs: one that turns speech into text, and one that
+writes summaries and finds tasks. These are large files — usually between one and two gigabytes in total — and the app
+shows the size before it starts. They come from Hugging Face, a public library of AI models. None of your notes are
+sent with the download.</p>
+<ul>
+<li>It is a one-time download. After it, recording and processing work with no internet at all, even in aeroplane mode.</li>
+<li>It uses Wi-Fi only, unless you choose to allow mobile data on the setup screen.</li>
+<li>If the connection drops, the download resumes by itself.</li>
+</ul>
+
+<h3>Where are my notes stored?</h3>
+<p>On your phone, in blurt's private storage, which other apps cannot read. blurt does not upload your recordings,
+transcripts, summaries or tasks to us. A note only leaves your phone if you choose to send that specific note somewhere,
+such as Notion or Slack.</p>
+<p>To see how much space blurt is using, and to shrink old recordings, open <strong>Settings → Storage</strong>.</p>
+
+<h3>How do I back up my notes?</h3>
+<p>blurt does not yet have its own backup and restore. To keep a copy of your notes today:</p>
+<ul>
+<li>Open <strong>Settings → Export your notes</strong>, choose a format, and pick a folder. blurt writes every note into
+that folder — as readable Markdown files, one per note, or as a single machine-readable JSONL file.</li>
+<li>Then copy that folder somewhere safe, such as your computer or a storage service you trust.</li>
+</ul>
+<p class="muted">An export holds each note's title, summary, tasks and transcript. It does not include the audio
+recordings, and it can't currently be imported back into blurt. Exporting never changes or deletes anything in the
+app.</p>
+<p>If you use Obsidian, you can also connect a folder under <strong>Settings → Destinations</strong> and send notes to it
+as Markdown.</p>
+
+<h2>Who makes blurt</h2>
+<p>blurt is made by <strong>Sentinel Labs</strong>, a sole proprietorship in India owned by Aditya Vora.</p>
+
+<footer>
+blurt is a private voice-notes app. Recording, transcription and summarisation all run on your device.
+· <a href="../">Privacy policy</a>
+</footer>
+
+</div>
+</body>
+</html>

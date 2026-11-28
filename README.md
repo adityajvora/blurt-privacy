@@ -4,6 +4,10 @@ The published privacy policy for the **blurt** Android app.
 
 **Live at:** https://adityajvora.github.io/blurt-privacy/
 
+**Support page:** https://adityajvora.github.io/blurt-privacy/support/ (the
+`support/index.html` file). The support email appears there twice; change it
+alongside the policy's.
+
 This repository is public because GitHub Pages requires it on a free account.
 It contains **only** this policy page — no product code. The blurt source
 repository remains private.

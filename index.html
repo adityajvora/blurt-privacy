@@ -33,7 +33,7 @@
 <div class="wrap">
 
 <h1>blurt — Privacy Policy</h1>
-<p class="sub">Last updated 23 August 2026 · Version 1.0</p>
+<p class="sub">Last updated 28 November 2026 · Version 1.1 · Covers blurt for Android</p>
 
 <div class="card">
 <p class="lede"><strong>The short version.</strong> blurt records voice notes, turns them into text, and summarises them
@@ -43,8 +43,9 @@ kind. There is nothing for us to look at, sell, or lose.</p>
 </div>
 
 <h2>1. Who is responsible for your data</h2>
-<p>blurt is built and operated by <strong>Aditya Vora</strong>, an individual developer based in India, acting as the
-<em>data controller</em> (the person who decides how and why personal data is handled).</p>
+<p>blurt is built and operated by <strong>Sentinel Labs</strong>, a sole proprietorship owned by <strong>Aditya Vora</strong>,
+based in India. Sentinel Labs is the <em>data controller</em> (under India's law, the <em>data fiduciary</em>): the party that
+decides how and why personal data is handled.</p>
 <p>Privacy questions, requests and complaints: <strong><a href="mailto:sentinelthoughtworks@gmail.com">sentinelthoughtworks@gmail.com</a></strong></p>
 <p class="muted">For the purposes of India's Digital Personal Data Protection Act, 2023 and the Digital Personal Data
 Protection Rules, 2025, the same contact acts as the <strong>Grievance Officer</strong>. We aim to acknowledge every request
@@ -58,10 +59,16 @@ transmitted to us.</p>
 <tr><td>Audio recordings</td><td>The note you recorded</td><td>Your device only</td></tr>
 <tr><td>Transcripts, summaries, tasks, reminders</td><td>The output of on-device speech recognition and summarisation</td><td>Your device only</td></tr>
 <tr><td>Folders, tags, corrections, settings</td><td>How you organise and configure the app</td><td>Your device only</td></tr>
-<tr><td>Your first name (optional)</td><td>To address you in the app</td><td>Your device only</td></tr>
+<tr><td>Your name (optional)</td><td>To address you in the app</td><td>Your device only</td></tr>
 <tr><td>Your email (optional)</td><td>Only if you asked for product updates</td><td>Your device only — see §4</td></tr>
+<tr><td>When you agreed to the recording promise</td><td>The date and time you ticked the box at setup — see §5</td><td>Your device only</td></tr>
+<tr><td>Your Hugging Face access token (optional)</td><td>Only if you paste one in, to download models that need it</td><td>Your device only — see §4 and §11</td></tr>
+<tr><td>Notion and Slack connection details (optional)</td><td>Only if you connect them, to send notes you choose</td><td>Your device only, encrypted — see §11</td></tr>
 </table>
-<p><strong>Uninstalling blurt deletes all of it.</strong> There is no copy anywhere else.</p>
+<p><strong>Uninstalling blurt deletes all of it.</strong> blurt switches off Android's automatic backup to Google Drive, so no
+copy of your notes is kept in your Google account. One exception to know about: if you move to a new phone using Android's
+own phone-to-phone transfer, Android may copy blurt's data directly to your new phone. That copy goes from your device to your
+device and never passes through us.</p>
 
 <h2>3. What we never do</h2>
 <ul>
@@ -80,24 +87,40 @@ do not "sell" or "share" personal information as those terms are defined, and we
 them — those run on your device's own processor and work in aeroplane mode.</p>
 <table>
 <tr><th>When</th><th>Who receives it</th><th>What they receive</th></tr>
-<tr><td>Downloading an AI model (once per model)</td><td>Hugging Face, Inc. (<code>huggingface.co</code>)</td><td>A normal web request: your IP address and the file requested. No note content.</td></tr>
-<tr><td>You tap Send to Notion on a specific note</td><td>Notion Labs, Inc. (<code>api.notion.com</code>)</td><td>That note's content, and your Notion credentials, which you supplied</td></tr>
+<tr><td>Downloading an AI model (once per model; Wi-Fi only unless you allow mobile data)</td><td>Hugging Face, Inc. (<code>huggingface.co</code> and its download servers)</td><td>A normal web request: your IP address and the file requested. If you saved a Hugging Face access token, it is sent to Hugging Face with the request. No note content.</td></tr>
+<tr><td>You connect Notion</td><td>Notion Labs, Inc. (<code>api.notion.com</code>)</td><td>Notion's sign-in page opens in your browser. The app then sends the integration ID and secret you entered to Notion, once, to receive an access token.</td></tr>
+<tr><td>You tap Send to Notion on a specific note</td><td>Notion Labs, Inc. (<code>api.notion.com</code>)</td><td>That note's content, and the Notion access token</td></tr>
 <tr><td>You tap Send to Slack on a specific note</td><td>Slack Technologies (<code>hooks.slack.com</code>)</td><td>That note's content, sent to the webhook you configured</td></tr>
 </table>
-<p>Exporting to Obsidian writes a file to a folder you choose on your own device and involves no network request at all.</p>
+<p>Exporting to Obsidian, or using <strong>Settings → Export your notes</strong>, writes files to a folder you choose on your
+own device and involves no network request at all. Adding a task to your calendar opens your phone's calendar app. Sharing a
+note opens Android's share menu and hands the note's text to the app you pick. What those apps do with it, including syncing
+your calendar online, is governed by their own policies.</p>
+<p>This version of blurt has no cloud AI feature, no in-app purchases and no sign-in of any kind.</p>
 <p><strong>The optional product-update email is not currently transmitted anywhere.</strong> If you enter it, it is stored on
 your device only. Should we ever begin sending update emails, we will ask for your consent again first, and this policy will
 be updated before that happens.</p>
 <p>You can review a running count of every network request blurt has made, on your own device, under
 <strong>Settings → Privacy</strong>.</p>
 
-<h2>5. Legal bases for processing (UK/EU GDPR)</h2>
+<h2>5. Recording other people</h2>
+<p>blurt records whatever your phone's microphone hears, which can include other people. Laws on recording conversations
+differ between countries and states: some require everyone's permission. During setup you agree to follow your local laws
+and to ask permission before recording others, and blurt keeps the date and time you agreed on your device. Following those
+laws is your responsibility, since only you know when and where you record.</p>
+
+<h2>6. AI-generated notes can be wrong</h2>
+<p>Transcripts, summaries, tasks and reminders are produced automatically by AI models running on your phone. They can
+mishear words, leave things out, or get facts, names, dates and numbers wrong. Check anything important against the recording
+before relying on it.</p>
+
+<h2>7. Legal bases for processing (UK/EU GDPR)</h2>
 <p>Where the UK or EU General Data Protection Regulation applies, our legal bases are:</p>
 <table>
 <tr><th>Activity</th><th>Legal basis</th></tr>
 <tr><td>Recording, transcribing and summarising on your device</td><td><strong>Article 6(1)(b)</strong> — performance of the contract: this is the service you installed the app to receive.</td></tr>
 <tr><td>Downloading AI models</td><td><strong>Article 6(1)(b)</strong> — the app cannot function without them.</td></tr>
-<tr><td>Sending a note to Notion, Slack or a file</td><td><strong>Article 6(1)(a)</strong> — consent, given by the specific action of tapping Send. You may withdraw it at any time by disconnecting the destination.</td></tr>
+<tr><td>Sending a note to Notion, Slack, a file or another app</td><td><strong>Article 6(1)(a)</strong> — consent, given by the specific action of tapping Send. You may withdraw it at any time by disconnecting the destination.</td></tr>
 <tr><td>Storing an optional email for product updates</td><td><strong>Article 6(1)(a)</strong> — consent, which you may withdraw by clearing the field.</td></tr>
 </table>
 <p>Voice recordings can contain <em>special category</em> data under Article 9 if you happen to discuss health, beliefs or
@@ -105,7 +128,7 @@ similar topics. Because that content never reaches us and is processed only on y
 do not process it as a controller in any meaningful sense. If you choose to export such a note to a third-party service, you
 are doing so on the basis of your explicit consent under Article 9(2)(a).</p>
 
-<h2>6. Your rights</h2>
+<h2>8. Your rights</h2>
 <p>You have the rights below. Because your data lives only on your device, <strong>most of them you can exercise directly,
 immediately, without asking anyone</strong> — which is stronger than a request process, not weaker.</p>
 <table>
@@ -123,46 +146,49 @@ immediately, without asking anyone</strong> — which is stronger than a request
 data protection authority; in the UK, the <a href="https://ico.org.uk/">Information Commissioner's Office</a>; in India, the
 Data Protection Board of India. We would appreciate the chance to resolve it first.</p>
 
-<h2>7. International transfers</h2>
-<p>Your notes are not transferred anywhere. The limited requests in §4 reach providers that may process data outside your
+<h2>9. International transfers</h2>
+<p>Your notes are not transferred anywhere unless you send them. The limited requests in §4 reach providers that may process data outside your
 country — Hugging Face, Notion and Slack are United States companies. Those transfers occur only when you download a model
 or explicitly send a note, and are governed by each provider's own safeguards, including Standard Contractual Clauses and the
 EU-US Data Privacy Framework where applicable. Their privacy policies govern what they do with what they receive.</p>
 
-<h2>8. How long data is kept</h2>
+<h2>10. How long data is kept</h2>
 <p>For as long as you keep it, and no longer. We hold nothing, so we impose no retention period of our own. Two details worth
 knowing:</p>
 <ul>
 <li>A deleted note is retained on your device for <strong>7 days</strong> so an accidental deletion can be undone, then removed.</li>
-<li>You can have blurt automatically delete audio after transcription, under <strong>Settings → Storage</strong>.</li>
+<li>You can turn on automatic clean-up under <strong>Settings → Storage</strong>. When your recordings pass a size you
+choose, the oldest recordings' audio moves to Recently Deleted and is removed 7 days later. The transcript and summary are
+kept. It is off unless you turn it on.</li>
 </ul>
 
-<h2>9. Security</h2>
-<p>blurt stores its data in app-private storage, which Android prevents other apps from reading. Credentials for optional
-destinations such as Notion or Slack are held using Android's encrypted storage, protected by your device's hardware-backed
-keystore. The app permits no unencrypted network connections. The strongest protection, however, is architectural: content
+<h2>11. Security</h2>
+<p>blurt stores its data in app-private storage, which Android prevents other apps from reading. The Notion access token and
+the Slack webhook address are held using Android's encrypted storage, protected by your device's hardware-backed keystore. The
+Notion integration secret is used once to connect and is not kept. The optional Hugging Face access token is kept in
+app-private storage but is not currently encrypted. The app permits no unencrypted network connections. The strongest protection, however, is architectural: content
 that is never transmitted cannot be intercepted, and a breach of our systems cannot expose notes we do not hold.</p>
 <p>You should also protect the device itself with a screen lock, since anyone with access to an unlocked phone can open the app.</p>
 
-<h2>10. Personal data breaches</h2>
+<h2>12. Personal data breaches</h2>
 <p>Because we hold no user content, a breach of any system we operate could not expose your notes. Should a breach
 nevertheless occur that affects personal data for which we are responsible, we will notify the relevant supervisory
 authority and affected individuals as required — within 72 hours under the UK/EU GDPR, and as prescribed by the Digital
 Personal Data Protection Rules, 2025 in India.</p>
 
-<h2>11. Children</h2>
+<h2>13. Children</h2>
 <p>blurt is not directed at, or intended for, children. We do not knowingly process the personal data of anyone under 18.
 India's Digital Personal Data Protection Act treats anyone under 18 as a child and requires verifiable parental consent; we
 do not seek to process children's data at all. If you believe a child has used the app, deleting the app removes all
 associated data from the device.</p>
 
-<h2>12. Changes to this policy</h2>
+<h2>14. Changes to this policy</h2>
 <p>If this policy changes materially — particularly if blurt ever begins transmitting data it does not transmit today — we
 will update this page, revise the date at the top, and surface the change in the app before the new behaviour takes effect.
 Past versions remain visible in this page's public revision history.</p>
 
-<h2>13. Contact</h2>
-<p>Aditya Vora — individual developer, India<br>
+<h2>15. Contact</h2>
+<p>Sentinel Labs (sole proprietorship of Aditya Vora), India<br>
 <a href="mailto:sentinelthoughtworks@gmail.com">sentinelthoughtworks@gmail.com</a></p>
 
 <footer>
